@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WeatherApp</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet "  >
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.0/css/boxicons.min.css" rel="stylesheet " >
+    <link rel="stylesheet " href="./style.css" >
+
+</head>
+
+<body>
+<div class="container">
+    <div class="header">
+        <h2>Weather</h2>
+        <div class="weather-input">
+            <input type="text" name="city" placeholder="Enter your city name" id="city-input">
+            <button class="Button" id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>Search
+            </button>
+            <button class="Button" id="LocationBtn" >
+                <i class="fa-solid fa-compass"></i>Current Location
+            </button>
+        </div>
+    </div>
+    <div class="weather-data">
+        <div class="weather-left">
+            <div class="card">
+                <div class="current-weather">
+                    <div class="details">
+                        <h2>Now</h2>
+                        <p> ─────&deg;C</p>
+                        <p> ─────</p>
+                    </div>
+                    <div class="weather-icon">
+                        <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="Partly Cloudy">
+
+                    </div>
+
+                </div>
+                <hr>
+                <div class="card-footer">
+                    <p><i class="fa-solid fa-calendar-days"></i> ─────</p>
+                    <p><i class="fa-solid fa-location-dot"></i> ─────</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<br>
+
+<div class="card1 ">
+    <h2>5 day's forecast</h2>
+    <div class="day-forecast">
+        <div class="forecast-item">
+            <div class="icon-wrapper">
+                <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="Partly Cloudy">
+                <span>─────&deg;C</span>
+            </div>
+            <p>─────</p>
+            <p>─────</p>
+        </div>
+    </div>
+</div>
+<div class="weather-right">
+    <h2>Today's Highlights</h2>
+    <div class="highlights">
+        <div class="card ">
+            <div class="card-head">
+                <p>Air Quality Index</p>
+                <p class="air-index air-1">Good</p>
+            </div>
+        </div>
+        <div class="air-indices">
+            <i class="fa-solid fa-wind"></i>
+            <div class="item">
+                <p>PM10</p>
+                <h2>─────</h2>
+            </div>
+            <div class="item">
+                <p>SO2</p>
+                <h2>─────</h2>
+            </div>
+            <div class="item">
+                <p>CO</p>
+                <h2>─────</h2>
+            </div>
+            <div class="item">
+                <p>NH3</p>
+                <h2>─────</h2>
+            </div>
+            <div class="item">
+                <p>NO2</p>
+                <h2>─────</h2>
+            </div>
+            <div class="item">
+                <p>NO</p>
+                <h2>─────</h2>
+            </div>
+            <div class="item">
+                <p>O3</p>
+                <h2>─────</h2>
+            </div>
+        </div>
+    </div >
+
+</div>
+<div class="card2">
+    <div class="card-head1">
+        <p>Sunrise-Sunset</p>
+        <div class="sunrise-sunset">
+            <div class="item">
+                <div class="icon">
+                    <i class="fa-solid fa-sun"></i>
+                </div>
+                <div>
+                    <p>Sunrise</p>
+                    <h2>─────</h2>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="item">
+            <div class="icon">
+                <i class="fa-solid fa-cloud-sun"></i>
+
+            </div>
+            <div>
+                <p>Sunset</p>
+                <h2>─────</h2>
+            </div>
+        </div>
+
+
+    </div>
+</div>
+<div class="card3" >
+    <div class="card-head2 ">
+        <p>Humidity</p>
+        <div class="card-item">
+            <i class="fa-solid fa-droplet"></i>
+            <h2 id="humidityVal">─────%</h2>
+
+        </div>
+    </div>
+</div >
+<div class="card4 ">
+    <div class="card-head3 ">
+        <p>Visibility</p>
+        <div class="card-item">
+            <i class="fa-solid fa-eye"></i>
+            <h2 id="visibilityVal">─────km/h</h2>
+        </div >
+    </div>
+</div>
+<div class="card5">
+    <div class="card-head4">
+        <p>Pressure</p>
+        <div class="card-item">
+            <i class="fa-solid fa-campass"></i>
+            <h2 id="pressureVal">─────hpa</h2>
+        </div>
+    </div>
+</div>
+<div class="card6">
+    <div class="card-head5 ">
+        <p>Wind speed</p>
+        <div class="card-item">
+            <i class="fa-solid fa-wind"></i>
+            <h2 id="windsVal">─────m/s</h2>
+        </div>
+
+    </div>
+</div>
+<div class="card7">
+    <div class="card-head6 ">
+        <p>Feels Like</p>
+        <div class="card-item">
+            <i class="fa-solid fa-temperature-full"></i>
+            <h2 id="feelsVal">─────&deg;C</h2>
+        </div>
+
+    </div>
+</div>
+
+<div class="hourly-forecast">
+    <h2>Today at</h2>
+    <div class="card8">
+        <p>6AM</p>
+        <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="Partly Cloudy">
+        <p >─────&deg;C</p>
+    </div>
+    <div class="card8">
+        <p>9AM</p>
+        <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="Partly Cloudy">
+        <p >─────&deg;C</p>
+    </div>
+    <div class="card8">
+        <p>12PM</p>
+        <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="Partly Cloudy">
+        <p >─────&deg;C</p>
+    </div>
+    <div class="card8">
+        <p>3PM</p>
+        <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="Partly Cloudy">
+        <p >─────&deg;C</p>
+    </div>
+    <div class="card8">
+        <p>6PM</p>
+        <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="Partly Cloudy">
+        <p >─────&deg;C</p>
+    </div>
+    <div class="card8">
+        <p>9PM</p>
+        <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="Partly Cloudy">
+        <p >─────&deg;C</p>
+    </div>
+    <div class="card8">
+        <p>12AM</p>
+        <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="Partly Cloudy">
+        <p >─────&deg;C</p>
+    </div>
+    <div class="card8">
+        <p>6AM</p>
+        <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="Partly Cloudy">
+        <p >─────&deg;C</p>
+    </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.30.1/moment.min.js"></script>
+<script src="/script.js"></script>
+
+</body>
